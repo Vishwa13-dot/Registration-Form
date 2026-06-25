@@ -34,10 +34,11 @@ function SimpleForm() {
     >
       <Form className="border border-black p-4 rounded max-w-md mx-auto flex flex-col gap-4">
         <div>
-          <label className="block mb-1">Fullname</label>
+          <label className="block mb-1">FullName</label>
           <Field
             name="fullname"
             type="text"
+            placeholder="Firstname Lastname"
             className="w-full border border-black p-2 rounded"
           />
           <ErrorMessage 
